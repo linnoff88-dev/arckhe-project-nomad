@@ -187,7 +187,7 @@
   <div class="grid g3">
     <div class="card"><h3>Minimum (panel only)</h3><p>2 GHz dual-core processor, 4 GB of RAM (the whole stack without AI runs in under 1 GB) and at least 5 GB free (10 GB to be comfortable). Debian-based OS (Ubuntu 26.04 LTS recommended; 24.04 LTS and Debian 12 also supported).</p></div>
     <div class="card"><h3>Optimal (with AI)</h3><p>Ryzen 7 or Core i7, 32 GB of RAM, an NVIDIA RTX 3060 or equivalent graphics card and 250 GB free, preferably on SSD. The AI assistant alone brings the install to about 25 GB.</p></div>
-    <div class="card"><h3>Access and network</h3><p>Administrator permission (sudo) to install and a stable internet connection during installation. On Windows, the path is WSL2 (a Linux inside Windows), maintained by the community: <a href='https://www.projectnomad.us/install/wsl2' target='_blank' rel='noopener'>WSL2 install guide</a>. How much space each content takes is in the <a href='https://github.com/Crosstalk-Solutions/project-nomad/blob/main/FAQ.md' target='_blank' rel='noopener'>official FAQ</a>.</p></div>
+    <div class="card"><h3>Access and network</h3><p>Administrator permission (sudo) to install and a stable internet connection during installation. On Windows, the path is WSL2 (a Linux inside Windows), maintained by the community: <a href='https://www.projectnomad.us/install/wsl2' target='_blank' rel='noopener'>WSL2 install guide</a>. How much space each content takes is in the <a href='https://github.com/Crosstalk-Solutions/arckhe-project-nomad/blob/main/FAQ.md' target='_blank' rel='noopener'>official FAQ</a>.</p></div>
   </div>
 </div></section>
 
@@ -201,7 +201,7 @@
     <p>Open a terminal on Linux and paste the block below (it downloads and runs the installer; it needs sudo). Step by step with Ubuntu: <a href="https://www.projectnomad.us/install" target="_blank" rel="noopener">install guide</a>.</p>
 <pre>sudo apt-get update &amp;&amp; \
 sudo apt-get install -y curl &amp;&amp; \
-curl -fsSL https://raw.githubusercontent.com/Crosstalk-Solutions/project-nomad/refs/heads/main/install/install_nomad.sh \
+curl -fsSL https://raw.githubusercontent.com/Crosstalk-Solutions/arckhe-project-nomad/refs/heads/main/install/install_nomad.sh \
   -o install_nomad.sh &amp;&amp; \
 sudo bash install_nomad.sh</pre>
   </div></div>
@@ -222,9 +222,9 @@ sudo bash install_nomad.sh</pre>
   <div class="step"><div class="b">5</div><div>
     <h3>Day-to-day care</h3>
     <p>Once installed, there are maintenance scripts in the project folder.</p>
-<pre>sudo bash /opt/project-nomad/start_nomad.sh    <span class="c"># starts the containers</span>
-sudo bash /opt/project-nomad/stop_nomad.sh     <span class="c"># stops the containers</span>
-sudo bash /opt/project-nomad/update_nomad.sh   <span class="c"># updates the Command Center</span></pre>
+<pre>sudo bash /opt/arckhe-project-nomad/start_nomad.sh    <span class="c"># starts the containers</span>
+sudo bash /opt/arckhe-project-nomad/stop_nomad.sh     <span class="c"># stops the containers</span>
+sudo bash /opt/arckhe-project-nomad/update_nomad.sh   <span class="c"># updates the Command Center</span></pre>
   </div></div>
 </div></section>
 

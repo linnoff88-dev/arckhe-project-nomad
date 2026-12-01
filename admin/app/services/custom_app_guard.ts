@@ -25,7 +25,7 @@ const TRUSTED_REGISTRIES = ['docker.io', 'registry-1.docker.io', 'ghcr.io', 'lsc
 
 /** Resolve the managed storage root (where bind mounts are expected to live). */
 export function getStorageRoot(): string {
-  return normalize(env.get('NOMAD_STORAGE_PATH', '/opt/project-nomad/storage')).replace(/\/+$/, '')
+  return normalize(env.get('NOMAD_STORAGE_PATH', '/opt/arckhe-project-nomad/storage')).replace(/\/+$/, '')
 }
 
 /** Normalize an absolute path: collapse `..`/`.` segments and strip any trailing slash. */

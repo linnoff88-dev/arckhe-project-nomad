@@ -1,7 +1,7 @@
 # nomad-translate
 
 Offline machine translation for the Information Library, shipped as a Supply
-Depot app. Issue [#1272](https://github.com/Crosstalk-Solutions/project-nomad/issues/1272).
+Depot app. Issue [#1272](https://github.com/Crosstalk-Solutions/arckhe-project-nomad/issues/1272).
 
 A path-preserving reverse proxy in front of `kiwix-serve`. Everything is
 forwarded byte for byte on the paths Kiwix already uses; only `text/html` under

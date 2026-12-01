@@ -688,14 +688,14 @@ export class SystemService {
       let latestVersion: string
       if (earlyAccess) {
         const response = await axios.get(
-          'https://api.github.com/repos/Crosstalk-Solutions/project-nomad/releases',
+          'https://api.github.com/repos/Crosstalk-Solutions/arckhe-project-nomad/releases',
           { headers: { Accept: 'application/vnd.github+json' }, timeout: 5000 }
         )
         if (!response?.data?.length) throw new Error('No releases found')
         latestVersion = response.data[0].tag_name.replace(/^v/, '').trim()
       } else {
         const response = await axios.get(
-          'https://api.github.com/repos/Crosstalk-Solutions/project-nomad/releases/latest',
+          'https://api.github.com/repos/Crosstalk-Solutions/arckhe-project-nomad/releases/latest',
           { headers: { Accept: 'application/vnd.github+json' }, timeout: 5000 }
         )
         if (!response?.data?.tag_name) throw new Error('Invalid response from GitHub API')
@@ -1093,7 +1093,7 @@ export class SystemService {
     }
 
     try {
-      const storagePath = env.get('NOMAD_STORAGE_PATH', '/opt/project-nomad/storage')
+      const storagePath = env.get('NOMAD_STORAGE_PATH', '/opt/arckhe-project-nomad/storage')
       const fsSizes = await si.fsSize()
       // Find the filesystem whose mount point is the longest prefix of storagePath
       const fs = fsSizes

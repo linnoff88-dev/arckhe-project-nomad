@@ -6,7 +6,7 @@ While many similar offline survival computers are designed to be run on bare-min
 
 Since its initial release, NOMAD has grown to include built-in AI chat with a Knowledge Base for document-aware responses, a System Benchmark with a community leaderboard, curated content collections with tiered options, and an Easy Setup Wizard to get new users up and running quickly.
 
-Project NOMAD is open source, released under the [Apache License 2.0](https://github.com/Crosstalk-Solutions/project-nomad/blob/main/LICENSE).
+Project NOMAD is open source, released under the [Apache License 2.0](https://github.com/Crosstalk-Solutions/arckhe-project-nomad/blob/main/LICENSE).
 
 ## Links
 

@@ -43,7 +43,7 @@ export class DockerService {
   // Hardcoded production default host storage root. A seeded/frozen child bind can
   // still carry this prefix even after NOMAD_STORAGE_PATH is set elsewhere, so it's
   // matched alongside the env value when relocating binds (#938).
-  public static DEFAULT_HOST_STORAGE_ROOT = '/opt/project-nomad/storage'
+  public static DEFAULT_HOST_STORAGE_ROOT = '/opt/arckhe-project-nomad/storage'
 
   // Resolved once: the host filesystem path backing the admin's /app/storage mount.
   // Child-service binds are rewritten to live under this so relocating the admin
@@ -1047,7 +1047,7 @@ export class DockerService {
      * We'll download the lightweight mini Wikipedia Top 100 zim file for this purpose.
      **/
     const WIKIPEDIA_ZIM_URL =
-      'https://github.com/Crosstalk-Solutions/project-nomad/raw/refs/heads/main/install/wikipedia_en_100_mini_2026-01.zim'
+      'https://github.com/Crosstalk-Solutions/arckhe-project-nomad/raw/refs/heads/main/install/wikipedia_en_100_mini_2026-01.zim'
     const filename = 'wikipedia_en_100_mini_2026-01.zim'
     const filepath = join(process.cwd(), ZIM_STORAGE_PATH, filename)
     logger.info(`[DockerService] Kiwix Serve pre-install: Downloading ZIM file to ${filepath}`)

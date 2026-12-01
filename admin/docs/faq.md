@@ -291,23 +291,23 @@ For advanced troubleshooting or when you can't access the web interface, NOMAD i
 
 **Start all services:**
 ```bash
-sudo bash /opt/project-nomad/start_nomad.sh
+sudo bash /opt/arckhe-project-nomad/start_nomad.sh
 ```
 
 **Stop all services:**
 ```bash
-sudo bash /opt/project-nomad/stop_nomad.sh
+sudo bash /opt/arckhe-project-nomad/stop_nomad.sh
 ```
 
 **Update Command Center:**
 ```bash
-sudo bash /opt/project-nomad/update_nomad.sh
+sudo bash /opt/arckhe-project-nomad/update_nomad.sh
 ```
 *Note: This updates the Command Center only, not individual apps. Update apps through the web interface.*
 
 **Uninstall NOMAD:**
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Crosstalk-Solutions/project-nomad/refs/heads/main/install/uninstall_nomad.sh -o uninstall_nomad.sh
+curl -fsSL https://raw.githubusercontent.com/Crosstalk-Solutions/arckhe-project-nomad/refs/heads/main/install/uninstall_nomad.sh -o uninstall_nomad.sh
 sudo bash uninstall_nomad.sh
 ```
 *Warning: This cannot be undone. All data will be deleted.*
