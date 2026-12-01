@@ -1,6 +1,6 @@
 # Project NOMAD (ARCKHÉ fork)
 
-[![Project NOMAD: the world's knowledge stays with you](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Project NOMAD: the world's knowledge stays with you](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-project-nomad/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ What if the internet goes down, or you are somewhere it never reaches? Project N
 
 ## 📖 Usage guide
 
-Full guide (summary + step by step): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full guide (summary + step by step): **https://linnoff88-dev.github.io/arckhe-project-nomad/guia/en/**
 
 🎬 Video: coming soon.
 

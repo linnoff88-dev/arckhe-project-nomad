@@ -14,7 +14,7 @@
 
 </div>
 
-[![Project NOMAD: o conhecimento do mundo continua com vocêÂª](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
+[![Project NOMAD: o conhecimento do mundo continua com vocêÂª](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-project-nomad/guia/)
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
@@ -27,7 +27,7 @@ Precisa de internet sêÂ³ para instalar e para baixar o conteêÂºdo que 
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (resumo + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
+Guia completo (resumo + passo a passo): **https://linnoff88-dev.github.io/arckhe-project-nomad/guia/**
 
 ê°Å¸Å½Â¬ VêÂ­deo: em breve.
 
