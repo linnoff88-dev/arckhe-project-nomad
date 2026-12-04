@@ -85,7 +85,7 @@ You can also use the **Content Explorer** to browse all available ZIM content be
 Content is as current as when it was last downloaded. Wikipedia snapshots are typically updated monthly. Check the file names or descriptions for dates.
 
 ### Can I add my own files?
-Yes — with the Knowledge Base. Upload PDFs, text files, and other documents to the [Knowledge Base](/knowledge-base), and the AI can reference them when answering your questions. This uses semantic search to find relevant information from your uploaded files.
+Yes — with the Knowledge Base. Upload PDFs, text files, and other documents to the [Knowledge Base](/), and the AI can reference them when answering your questions. This uses semantic search to find relevant information from your uploaded files.
 
 For Kiwix content, NOMAD uses standard ZIM files. For educational content, Kolibri uses its own channel format.
 
@@ -102,14 +102,14 @@ This helps you balance content coverage against storage usage.
 ## AI Questions
 
 ### How do I use the AI chat?
-1. Go to [AI Chat](/chat) from the Command Center
+1. Go to [AI Chat](/) from the Command Center
 2. Type your question or request
 3. The AI responds in conversational style
 
-The AI must be installed first — enable it during Easy Setup or install it from the [Supply Depot](/supply-depot) page.
+The AI must be installed first — enable it during Easy Setup or install it from the [Supply Depot](/) page.
 
 ### How do I upload documents to the Knowledge Base?
-1. Go to **[Knowledge Base →](/knowledge-base)**
+1. Go to **[Knowledge Base →](/)**
 2. Upload your documents (PDFs, text files, etc.)
 3. Documents are processed and indexed automatically
 4. Ask questions in AI Chat — the AI will reference your uploaded documents when relevant
@@ -121,7 +121,7 @@ NOMAD documentation is automatically added to the Knowledge Base when the AI Ass
 ### What is the System Benchmark?
 The System Benchmark tests your hardware performance and generates a NOMAD Score — a weighted composite of CPU, memory, disk, and AI performance. You can create a Builder Tag (a NOMAD-themed identity like "Tactical-Llama-1234") and share your results with the [community leaderboard](https://benchmark.projectnomad.us).
 
-Go to **[System Benchmark →](/settings/benchmark)** to run one.
+Go to **[System Benchmark →](/)** to run one.
 
 ### What is the Early Access Channel?
 The Early Access Channel lets you opt in to receive release candidate builds with the latest features and improvements before they hit stable releases. You can enable or disable it from **Settings → Check for Updates**. Early access builds may contain bugs — if you prefer stability, stay on the stable channel.
@@ -152,7 +152,7 @@ The Maps feature requires downloaded map data. If you see a blank area:
 This usually means the Information Library service started before its Kiwix library index was fully initialized.
 
 Try this recovery flow:
-1. Go to **[Supply Depot](/supply-depot)**
+1. Go to **[Supply Depot](/)**
 2. Stop **Information Library (Kiwix)**
 3. Wait 10-15 seconds, then start it again
 4. If the error persists, run **Force Reinstall** for Information Library from the same page
@@ -173,18 +173,18 @@ NOMAD automatically detects NVIDIA GPUs when the NVIDIA Container Toolkit is ins
 
 1. **Install an NVIDIA GPU** in your server (if not already present)
 2. **Install the NVIDIA Container Toolkit** on the host — follow the [official installation guide](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html)
-3. **Reinstall the AI Assistant** — Go to [Supply Depot](/supply-depot), find AI Assistant, and click **Force Reinstall**
+3. **Reinstall the AI Assistant** — Go to [Supply Depot](/), find AI Assistant, and click **Force Reinstall**
 
 NOMAD will detect the GPU during installation and configure the AI to use it automatically. You'll see "NVIDIA container runtime detected" in the installation progress.
 
-**Tip:** Run a [System Benchmark](/settings/benchmark) before and after to see the difference. GPU-accelerated systems typically see 100+ tokens per second vs 10-15 on CPU only.
+**Tip:** Run a [System Benchmark](/) before and after to see the difference. GPU-accelerated systems typically see 100+ tokens per second vs 10-15 on CPU only.
 
 ### I added/changed my GPU but AI is still slow
 
 When you add or swap a GPU, NOMAD needs to reconfigure the AI container to use it:
 
 1. Make sure the **NVIDIA Container Toolkit** is installed on the host
-2. Go to **[Supply Depot](/supply-depot)**
+2. Go to **[Supply Depot](/)**
 3. Find the **AI Assistant** and click **Force Reinstall**
 
 Force Reinstall recreates the AI container with GPU support enabled. Without this step, the AI continues to run on CPU only.
@@ -196,10 +196,10 @@ NOMAD checks whether your GPU is actually accessible inside the AI container. If
 ### AI Chat not available
 
 The AI Chat page requires the AI Assistant to be installed first:
-1. Go to **[Supply Depot](/supply-depot)**
+1. Go to **[Supply Depot](/)**
 2. Install the **AI Assistant**
 3. Wait for the installation to complete
-4. The AI Chat will then be accessible from the home screen or [Chat](/chat)
+4. The AI Chat will then be accessible from the home screen or [Chat](/)
 
 ### Knowledge Base upload stuck
 
@@ -267,7 +267,7 @@ Yes, while you have internet access. Updates include:
 - Performance enhancements
 
 ### Can NOMAD update itself automatically?
-Yes. NOMAD can keep its software, its installed apps, and its content current on its own. Automatic updates are **opt-in and off by default** — you turn on what you want from **Settings → Updates** (and, for apps, a per-app toggle in the Supply Depot). They only run inside a time window you choose, after safety checks, and never apply major version jumps automatically. See the **[Updates guide](/docs/updates)** for a full walkthrough.
+Yes. NOMAD can keep its software, its installed apps, and its content current on its own. Automatic updates are **opt-in and off by default** — you turn on what you want from **Settings → Updates** (and, for apps, a per-app toggle in the Supply Depot). They only run inside a time window you choose, after safety checks, and never apply major version jumps automatically. See the **[Updates guide](/)** for a full walkthrough.
 
 ### How do I update content (Wikipedia, etc.)?
 Content updates are separate from software updates:
@@ -275,7 +275,7 @@ Content updates are separate from software updates:
 2. Check for newer versions of your installed content
 3. Download updated versions as needed
 
-You can also turn on **automatic content updates** so installed Wikipedia/ZIM libraries and map regions refresh on their own overnight — see the [Updates guide](/docs/updates).
+You can also turn on **automatic content updates** so installed Wikipedia/ZIM libraries and map regions refresh on their own overnight — see the [Updates guide](/).
 
 Tip: New Wikipedia snapshots are released approximately monthly.
 
@@ -330,7 +330,7 @@ No. The AI runs completely locally. Your conversations are not sent to any exter
 ## Getting More Help
 
 ### The AI can help
-Try asking a question in [AI Chat](/chat). The local AI can answer questions about many topics, including technical troubleshooting. If you've uploaded NOMAD documentation to the Knowledge Base, it can also help with NOMAD-specific questions.
+Try asking a question in [AI Chat](/). The local AI can answer questions about many topics, including technical troubleshooting. If you've uploaded NOMAD documentation to the Knowledge Base, it can also help with NOMAD-specific questions.
 
 ### Check the documentation
 You're in the docs now. Use the menu to find specific topics.
@@ -339,4 +339,4 @@ You're in the docs now. Use the menu to find specific topics.
 Get help from other NOMAD users on **[Discord](https://discord.com/invite/crosstalksolutions)**.
 
 ### Release Notes
-See what's changed in each version: **[Release Notes](/docs/release-notes)**
+See what's changed in each version: **[Release Notes](/)**

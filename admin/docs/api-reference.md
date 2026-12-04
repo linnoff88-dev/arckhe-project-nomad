@@ -9,8 +9,8 @@ NOMAD exposes a REST API for all operations. All endpoints are under `/api/` and
 The full, always-current endpoint reference is generated directly from the application's
 routes and validators and served as an interactive [Scalar](https://scalar.com) UI:
 
-- **[/reference](/reference)** — browse every endpoint, request/response schema, and try calls live
-- **[/api/openapi.json](/api/openapi.json)** — the raw OpenAPI 3.1 document (import into Postman, Insomnia, codegen, etc.)
+- **[/](/)** — browse every endpoint, request/response schema, and try calls live
+- **[/](/)** — the raw OpenAPI 3.1 document (import into Postman, Insomnia, codegen, etc.)
 
 Because it is derived from the same VineJS validators the API validates against, it never drifts
 from the implementation. Prefer it over any hand-written endpoint list.

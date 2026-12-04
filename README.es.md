@@ -1,6 +1,6 @@
 # Project NOMAD (fork de ARCKHÉ)
 
-[![Project NOMAD: el conocimiento del mundo sigue contigo](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-project-nomad/guia/es/)
+[![Project NOMAD: el conocimiento del mundo sigue contigo](https://linnoff88-dev.github.io/arckhe-project-nomad/guia/)](https://linnoff88-dev.github.io/arckhe-project-nomad/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

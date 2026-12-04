@@ -6,13 +6,13 @@ Distractor document for the #1341 off-topic eval suite. From MDN Web Docs (githu
 
 Functions are one of the fundamental building blocks in JavaScript. A function in JavaScript is similar to a procedure—a set of statements that performs a task or calculates a value, but for a procedure to qualify as a function, it should take some input and return an output where there is some obvious relationship between the input and the output. To use a function, you must define it somewhere in the scope from which you wish to call it.
 
-See also the [exhaustive reference chapter about JavaScript functions](/en-US/docs/Web/JavaScript/Reference/Functions) to get to know the details.
+See also the [exhaustive reference chapter about JavaScript functions](/) to get to know the details.
 
 ## Defining functions
 
 ### Function declarations
 
-A **function definition** (also called a **function declaration**, or **function statement**) consists of the [`function`](/en-US/docs/Web/JavaScript/Reference/Statements/function) keyword, followed by:
+A **function definition** (also called a **function declaration**, or **function statement**) consists of the [`function`](/) keyword, followed by:
 
 - The name of the function.
 - A list of parameters to the function, enclosed in parentheses and separated by commas.
@@ -26,7 +26,7 @@ function square(number) {
 }
 ```
 
-The function `square` takes one parameter, called `number`. The function consists of one statement that says to return the parameter of the function (that is, `number`) multiplied by itself. The [`return`](/en-US/docs/Web/JavaScript/Reference/Statements/return) statement specifies the value returned by the function, which is `number * number`.
+The function `square` takes one parameter, called `number`. The function consists of one statement that says to return the parameter of the function (that is, `number`) multiplied by itself. The [`return`](/) statement specifies the value returned by the function, which is `number * number`.
 
 Parameters are essentially passed to functions **by value** — so if the code within the body of a function assigns a completely new value to a parameter that was passed to the function, **the change is not reflected globally or in the code which called that function**.
 
@@ -77,7 +77,7 @@ See [function scopes and closures](#function_scopes_and_closures) for more infor
 
 ### Function expressions
 
-While the function declaration above is syntactically a statement, functions can also be created by a [function expression](/en-US/docs/Web/JavaScript/Reference/Operators/function).
+While the function declaration above is syntactically a statement, functions can also be created by a [function expression](/).
 
 Such a function can be **anonymous**; it does not have to have a name. For example, the function `square` could have been defined as:
 
@@ -130,7 +130,7 @@ if (num === 0) {
 
 In addition to defining functions as described here, you can also use the {{jsxref("Function")}} constructor to create functions from a string at runtime, much like {{jsxref("Global_Objects/eval", "eval()")}}.
 
-A **method** is a function that is a property of an object. Read more about objects and methods in [Working with objects](/en-US/docs/Web/JavaScript/Guide/Working_with_objects).
+A **method** is a function that is a property of an object. Read more about objects and methods in [Working with objects](/).
 
 ## Calling functions
 
@@ -146,7 +146,7 @@ The preceding statement calls the function with an argument of `5`. The function
 
 Functions must be _in scope_ when they are called, but the function declaration can be [hoisted](#function_hoisting) (appear below the call in the code). The scope of a function declaration is the function in which it is declared (or the entire program, if it is declared at the top level).
 
-The arguments of a function are not limited to strings and numbers. You can pass whole objects to a function. The `showProps()` function (defined in [Working with objects](/en-US/docs/Web/JavaScript/Guide/Working_with_objects#objects_and_properties)) is an example of a function that takes an object as an argument.
+The arguments of a function are not limited to strings and numbers. You can pass whole objects to a function. The `showProps()` function (defined in [Working with objects](/#objects_and_properties)) is an example of a function that takes an object as an argument.
 
 A function can call itself. For example, here is a function that computes factorials recursively:
 
@@ -171,7 +171,7 @@ console.log(factorial(5)); // 120
 
 There are other ways to call functions. There are often cases where a function needs to be called dynamically, or the number of arguments to a function vary, or in which the context of the function call needs to be set to a specific object determined at runtime.
 
-It turns out that _functions are themselves objects_ — and in turn, these objects have methods. (See the {{jsxref("Function")}} object.) The [`call()`](/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call) and [`apply()`](/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply) methods can be used to achieve this goal.
+It turns out that _functions are themselves objects_ — and in turn, these objects have methods. (See the {{jsxref("Function")}} object.) The [`call()`](/) and [`apply()`](/) methods can be used to achieve this goal.
 
 ### Function hoisting
 
@@ -244,7 +244,7 @@ function loop(x) {
 loop(0);
 ```
 
-However, some algorithms cannot be simple iterative loops. For example, getting all the nodes of a tree structure (such as the [DOM](/en-US/docs/Web/API/Document_Object_Model)) is easier via recursion:
+However, some algorithms cannot be simple iterative loops. For example, getting all the nodes of a tree structure (such as the [DOM](/)) is easier via recursion:
 
 ```js
 function walkTree(node) {
@@ -288,7 +288,7 @@ foo(3);
 
 ### Immediately Invoked Function Expressions (IIFE)
 
-An [Immediately Invoked Function Expression (IIFE)](/en-US/docs/Glossary/IIFE) is a code pattern that directly calls a function defined as an expression. It looks like this:
+An [Immediately Invoked Function Expression (IIFE)](/) is a code pattern that directly calls a function defined as an expression. It looks like this:
 
 ```js
 (function () {
@@ -306,11 +306,11 @@ Instead of saving the function in a variable, the function is immediately invoke
 - It creates an extra [scope](#function_scopes_and_closures) of variables, which helps to confine variables to the place where they are useful.
 - It is now an _expression_ instead of a sequence of _statements_. This allows you to write complex computation logic when initializing variables.
 
-For more information, see the [IIFE](/en-US/docs/Glossary/IIFE) glossary entry.
+For more information, see the [IIFE](/) glossary entry.
 
 ## Function scopes and closures
 
-Functions form a [scope](/en-US/docs/Glossary/Scope) for variables—this means variables defined inside a function cannot be accessed from anywhere outside the function. The function scope inherits from all the upper scopes. For example, a function defined in the global scope can access all variables defined in the global scope. A function defined inside another function can also access all variables defined in its parent function, and any other variables to which the parent function has access. On the other hand, the parent function (and any other parent scope) does _not_ have access to the variables and functions defined inside the inner function. This provides a sort of encapsulation for the variables in the inner function.
+Functions form a [scope](/) for variables—this means variables defined inside a function cannot be accessed from anywhere outside the function. The function scope inherits from all the upper scopes. For example, a function defined in the global scope can access all variables defined in the global scope. A function defined inside another function can also access all variables defined in its parent function, and any other variables to which the parent function has access. On the other hand, the parent function (and any other parent scope) does _not_ have access to the variables and functions defined inside the inner function. This provides a sort of encapsulation for the variables in the inner function.
 
 ```js
 // The following variables are defined in the global scope
@@ -549,11 +549,11 @@ function multiply(a, b = 1) {
 console.log(multiply(5)); // 5
 ```
 
-For more details, see [default parameters](/en-US/docs/Web/JavaScript/Reference/Functions/Default_parameters) in the reference.
+For more details, see [default parameters](//Default_parameters) in the reference.
 
 ### Rest parameters
 
-The [rest parameter](/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters) syntax allows us to represent an indefinite number of arguments as an array.
+The [rest parameter](//rest_parameters) syntax allows us to represent an indefinite number of arguments as an array.
 
 In the following example, the function `multiply` uses _rest parameters_ to collect arguments from the second one to the end. The function then multiplies these by the first argument.
 
@@ -568,7 +568,7 @@ console.log(arr); // [2, 4, 6]
 
 ## Arrow functions
 
-An [arrow function expression](/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions) (also called a _fat arrow_ to distinguish from a hypothetical `->` syntax in future JavaScript) has a shorter syntax compared to function expressions and does not have its own [`this`](/en-US/docs/Web/JavaScript/Reference/Operators/this), [`arguments`](/en-US/docs/Web/JavaScript/Reference/Functions/arguments), [`super`](/en-US/docs/Web/JavaScript/Reference/Operators/super), or [`new.target`](/en-US/docs/Web/JavaScript/Reference/Operators/new.target). Arrow functions are always anonymous.
+An [arrow function expression](//Arrow_functions) (also called a _fat arrow_ to distinguish from a hypothetical `->` syntax in future JavaScript) has a shorter syntax compared to function expressions and does not have its own [`this`](/), [`arguments`](//arguments), [`super`](/), or [`new.target`](/). Arrow functions are always anonymous.
 
 Two factors influenced the introduction of arrow functions: _shorter functions_ and _non-binding_ of `this`.
 
@@ -592,7 +592,7 @@ console.log(a3); // [8, 6, 7, 9]
 
 ### No separate this
 
-Until arrow functions, every new function defined its own [`this`](/en-US/docs/Web/JavaScript/Reference/Operators/this) value (a new object in the case of a constructor, undefined in [strict mode](/en-US/docs/Web/JavaScript/Reference/Strict_mode) function calls, the base object if the function is called as an "object method", etc.). This proved to be less than ideal with an object-oriented style of programming.
+Until arrow functions, every new function defined its own [`this`](/) value (a new object in the case of a constructor, undefined in [strict mode](/) function calls, the base object if the function is called as an "object method", etc.). This proved to be less than ideal with an object-oriented style of programming.
 
 ```js
 function Person() {
@@ -627,7 +627,7 @@ function Person() {
 }
 ```
 
-Alternatively, a [bound function](/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind) could be created so that the proper `this` value would be passed to the `growUp()` function.
+Alternatively, a [bound function](/) could be created so that the proper `this` value would be passed to the `growUp()` function.
 
 An arrow function does not have its own `this`; the `this` value of the enclosing execution context is used. Thus, in the following code, the `this` within the function that is passed to `setInterval` has the same value as `this` in the enclosing function:
 
@@ -648,7 +648,7 @@ const p = new Person();
 {{PreviousNext("Web/JavaScript/Guide/Control_flow_and_error_handling", "Web/JavaScript/Guide/Functions")}}
 
 Loops offer a quick and easy way to do something repeatedly. This
-chapter of the [JavaScript Guide](/en-US/docs/Web/JavaScript/Guide)
+chapter of the [JavaScript Guide](/)
 introduces the different iteration statements available to JavaScript.
 
 You can think of a loop as a computerized version of the game where you tell someone to
@@ -696,14 +696,14 @@ When a `for` loop executes, the following occurs:
 
 1. The initializing expression `initialization`, if any, is executed. This expression usually initializes one or more loop counters, but the syntax allows an expression of any degree of complexity. This expression can also declare variables.
 2. The `condition` expression is evaluated. If the value of `condition` is true, the loop statements execute. Otherwise, the `for` loop terminates. (If the `condition` expression is omitted entirely, the condition is assumed to be true.)
-3. The `statement` executes. To execute multiple statements, use a [block statement](/en-US/docs/Web/JavaScript/Reference/Statements/block) (`{ }`) to group those statements.
+3. The `statement` executes. To execute multiple statements, use a [block statement](/) (`{ }`) to group those statements.
 4. If present, the update expression `afterthought` is executed.
 5. Control returns to Step 2.
 
 ### Example
 
 In the example below, the function contains a `for` statement that counts
-the number of selected options in a scrolling list (a [`<select>`](/en-US/docs/Web/HTML/Reference/Elements/select)
+the number of selected options in a scrolling list (a [`<select>`](/)
 element that allows multiple selections).
 
 #### HTML
@@ -1053,7 +1053,7 @@ you modify the Array object (such as adding custom properties or methods).
 ## for...of statement
 
 The {{jsxref("Statements/for...of", "for...of")}} statement creates a loop Iterating
-over [iterable objects](/en-US/docs/Web/JavaScript/Reference/Iteration_protocols) (including
+over [iterable objects](/) (including
 {{jsxref("Array")}}, {{jsxref("Map")}}, {{jsxref("Set")}},
 {{jsxref("Functions/arguments", "arguments")}} object and so on), invoking a custom
 iteration hook with statements to be executed for the value of each distinct property.
@@ -1082,7 +1082,7 @@ for (const i of arr) {
 // Logs: 3 5 7
 ```
 
-The `for...of` and `for...in` statements can also be used with [destructuring](/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring). For example, you can simultaneously loop over the keys and values of an object using {{jsxref("Object.entries()")}}.
+The `for...of` and `for...in` statements can also be used with [destructuring](/). For example, you can simultaneously loop over the keys and values of an object using {{jsxref("Object.entries()")}}.
 
 ```js
 const obj = { foo: 1, bar: 2 };
@@ -1098,7 +1098,7 @@ for (const [key, val] of Object.entries(obj)) {
 
 {{PreviousNext("Web/JavaScript/Guide/Keyed_collections", "Web/JavaScript/Guide/Using_classes")}}
 
-JavaScript is designed on an object-based paradigm. An object is a collection of [properties](/en-US/docs/Glossary/Property/JavaScript), and a property is an association between a name (or _key_) and a value. A property's value can be a function, in which case the property is known as a [method](/en-US/docs/Glossary/Method).
+JavaScript is designed on an object-based paradigm. An object is a collection of [properties](/), and a property is an association between a name (or _key_) and a value. A property's value can be a function, in which case the property is known as a [method](/).
 
 Objects in JavaScript, just as in many other programming languages, can be compared to objects in real life. In JavaScript, an object is a standalone entity, with properties and type. Compare it with a cup, for example. A cup is an object with properties. A cup has a color, a design, weight, a material it is made of, etc. In the same way, JavaScript objects can have properties, which define their characteristics.
 
@@ -1106,7 +1106,7 @@ In addition to objects that are predefined in the browser, you can define your o
 
 ## Creating new objects
 
-You can create an object using an [object initializer](/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer). Alternatively, you can first create a constructor function and then instantiate an object by invoking that function with the `new` operator.
+You can create an object using an [object initializer](/). Alternatively, you can first create a constructor function and then instantiate an object by invoking that function with the `new` operator.
 
 ### Using object initializers
 
@@ -1122,7 +1122,7 @@ const obj = {
 };
 ```
 
-Each property name before the colon is either an identifier, a number literal, or a string literal, and each `valueN` is an expression whose value is assigned to the property name. The property name can also be an expression; computed keys need to be wrapped in square brackets. The [object initializer](/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer) reference contains a more detailed explanation of the syntax.
+Each property name before the colon is either an identifier, a number literal, or a string literal, and each `valueN` is an expression whose value is assigned to the property name. The property name can also be an expression; computed keys need to be wrapped in square brackets. The [object initializer](/) reference contains a more detailed explanation of the syntax.
 
 In this example, the newly created object is assigned to a variable `obj` — this is optional. If you do not need to refer to this object elsewhere, you do not need to assign it to a variable. (Note that you may need to wrap the object literal in parentheses if the object appears where a statement is expected, so as not to have the literal be confused with a block statement.)
 
@@ -1147,14 +1147,14 @@ const myHonda = {
 };
 ```
 
-Objects created with initializers are called _plain objects_, because they are instances of {{jsxref("Object")}}, but not any other object type. Some object types have special initializer syntaxes — for example, [array initializers](/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#array_literals) and [regex literals](/en-US/docs/Web/JavaScript/Guide/Regular_expressions#creating_a_regular_expression).
+Objects created with initializers are called _plain objects_, because they are instances of {{jsxref("Object")}}, but not any other object type. Some object types have special initializer syntaxes — for example, [array initializers](//Grammar_and_types#array_literals) and [regex literals](//Regular_expressions#creating_a_regular_expression).
 
 ### Using a constructor function
 
 Alternatively, you can create an object with these two steps:
 
 1. Define the object type by writing a constructor function. There is a strong convention, with good reason, to use a capital initial letter.
-2. Create an instance of the object with [`new`](/en-US/docs/Web/JavaScript/Reference/Operators/new).
+2. Create an instance of the object with [`new`](/).
 
 To define an object type, create a function for the object type that specifies its name, properties, and methods. For example, suppose you want to create an object type for cars. You want this type of object to be called `Car`, and you want it to have properties for make, model, and year. To do this, you would write the following function:
 
@@ -1232,11 +1232,11 @@ car1.color = "black";
 
 adds a property `color` to `car1`, and assigns it a value of `"black"`. However, this does not affect any other objects. To add the new property to all objects of the same type, you have to add the property to the definition of the `Car` object type.
 
-You can also use the [`class`](/en-US/docs/Web/JavaScript/Reference/Classes) syntax instead of the `function` syntax to define a constructor function. For more information, see the [class guide](/en-US/docs/Web/JavaScript/Guide/Using_classes).
+You can also use the [`class`](/) syntax instead of the `function` syntax to define a constructor function. For more information, see the [class guide](//Using_classes).
 
 ### Using the Object.create() method
 
-Objects can also be created using the {{jsxref("Object.create()")}} method. This method can be very useful, because it allows you to choose the [prototype](/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain) object for the object you want to create, without having to define a constructor function.
+Objects can also be created using the {{jsxref("Object.create()")}} method. This method can be very useful, because it allows you to choose the [prototype](//Inheritance_and_the_prototype_chain) object for the object you want to create, without having to define a constructor function.
 
 ```js
 // Animal properties and method encapsulation
@@ -1260,7 +1260,7 @@ fish.displayType(); // Logs: Fishes
 
 ## Objects and properties
 
-A JavaScript object has properties associated with it. Object properties are basically the same as variables, except that they are associated with objects, not [scopes](/en-US/docs/Glossary/Scope). The properties of an object define the characteristics of the object.
+A JavaScript object has properties associated with it. Object properties are basically the same as variables, except that they are associated with objects, not [scopes](/). The properties of an object define the characteristics of the object.
 
 For example, this example creates an object named `myCar`, with properties named `make`, `model`, and `year`, with their values set to `"Ford"`, `"Mustang"`, and `1969`:
 
@@ -1272,11 +1272,11 @@ const myCar = {
 };
 ```
 
-Like JavaScript variables, property names are case sensitive. Property names can only be strings or Symbols — all keys are [converted to strings](/en-US/docs/Web/JavaScript/Reference/Global_Objects/String#string_coercion) unless they are Symbols. [Array indices](/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array#array_indices) are, in fact, properties with string keys that contain integers.
+Like JavaScript variables, property names are case sensitive. Property names can only be strings or Symbols — all keys are [converted to strings](/) unless they are Symbols. [Array indices](/) are, in fact, properties with string keys that contain integers.
 
 ### Accessing properties
 
-You can access a property of an object by its property name. [Property accessors](/en-US/docs/Web/JavaScript/Reference/Operators/Property_accessors) come in two syntaxes: _dot notation_ and _bracket notation_. For example, you could access the properties of the `myCar` object as follows:
+You can access a property of an object by its property name. [Property accessors](/) come in two syntaxes: _dot notation_ and _bracket notation_. For example, you could access the properties of the `myCar` object as follows:
 
 ```js
 // Dot notation
@@ -1290,7 +1290,7 @@ myCar["model"] = "Mustang";
 myCar["year"] = 1969;
 ```
 
-An object property name can be any JavaScript string or [symbol](/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol), including an empty string. However, you cannot use dot notation to access a property whose name is not a valid JavaScript identifier. For example, a property name that has a space or a hyphen, that starts with a number, or that is held inside a variable can only be accessed using the bracket notation. This notation is also very useful when property names are to be dynamically determined, i.e., not determinable until runtime. Examples are as follows:
+An object property name can be any JavaScript string or [symbol](/), including an empty string. However, you cannot use dot notation to access a property whose name is not a valid JavaScript identifier. For example, a property name that has a space or a hyphen, that starts with a number, or that is held inside a variable can only be accessed using the bracket notation. This notation is also very useful when property names are to be dynamically determined, i.e., not determinable until runtime. Examples are as follows:
 
 ```js
 const myObj = {};
@@ -1347,7 +1347,7 @@ console.log(myCar); // { make: 'Ford', model: 'Mustang' }
 
 However, beware of using square brackets to access properties whose names are given by external input. This may make your code susceptible to [object injection attacks](https://github.com/eslint-community/eslint-plugin-security/blob/main/docs/the-dangers-of-square-bracket-notation.md).
 
-Nonexistent properties of an object have the value {{jsxref("undefined")}} (and not [`null`](/en-US/docs/Web/JavaScript/Reference/Operators/null)).
+Nonexistent properties of an object have the value {{jsxref("undefined")}} (and not [`null`](/)).
 
 ```js
 myCar.nonexistentProperty; // undefined
@@ -1357,11 +1357,11 @@ myCar.nonexistentProperty; // undefined
 
 There are three native ways to list/traverse object properties:
 
-- [`for...in`](/en-US/docs/Web/JavaScript/Reference/Statements/for...in) loops. This method traverses all of the enumerable string properties of an object as well as its prototype chain.
+- [`for...in`](/) loops. This method traverses all of the enumerable string properties of an object as well as its prototype chain.
 - {{jsxref("Object.keys()")}}. This method returns an array with only the enumerable own string property names ("keys") in the object `myObj`, but not those in the prototype chain.
 - {{jsxref("Object.getOwnPropertyNames()")}}. This method returns an array containing all the own string property names in the object `myObj`, regardless of if they are enumerable or not.
 
-You can use the bracket notation with [`for...in`](/en-US/docs/Web/JavaScript/Reference/Statements/for...in) to iterate over all the enumerable properties of an object. To illustrate how this works, the following function displays the properties of the object when you pass the object and the object's name as arguments to the function:
+You can use the bracket notation with [`for...in`](/) to iterate over all the enumerable properties of an object. To illustrate how this works, the following function displays the properties of the object when you pass the object and the object's name as arguments to the function:
 
 ```js
 function showProps(obj, objName) {
@@ -1413,11 +1413,11 @@ function listAllProperties(myObj) {
 }
 ```
 
-For more information, see [Enumerability and ownership of properties](/en-US/docs/Web/JavaScript/Guide/Enumerability_and_ownership_of_properties).
+For more information, see [Enumerability and ownership of properties](//Enumerability_and_ownership_of_properties).
 
 ### Deleting properties
 
-You can remove a non-inherited property using the [`delete`](/en-US/docs/Web/JavaScript/Reference/Operators/delete) operator. The following code shows how to remove a property.
+You can remove a non-inherited property using the [`delete`](/) operator. The following code shows how to remove a property.
 
 ```js
 // Creates a new object, myObj, with two properties, a and b.
@@ -1430,11 +1430,11 @@ console.log("a" in myObj); // false
 
 ## Inheritance
 
-All objects in JavaScript inherit from at least one other object. The object being inherited from is known as the prototype, and the inherited properties can be found in the `prototype` object of the constructor. See [Inheritance and the prototype chain](/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain) for more information.
+All objects in JavaScript inherit from at least one other object. The object being inherited from is known as the prototype, and the inherited properties can be found in the `prototype` object of the constructor. See [Inheritance and the prototype chain](//Inheritance_and_the_prototype_chain) for more information.
 
 ### Defining properties for all objects of one type
 
-You can add a property to all objects created through a certain [constructor](#using_a_constructor_function) using the [`prototype`](/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/prototype) property. This defines a property that is shared by all objects of the specified type, rather than by just one instance of the object. The following code adds a `color` property to all objects of type `Car`, and then reads the property's value from an instance `car1`.
+You can add a property to all objects created through a certain [constructor](#using_a_constructor_function) using the [`prototype`](/) property. This defines a property that is shared by all objects of the specified type, rather than by just one instance of the object. The following code adds a `color` property to all objects of type `Car`, and then reads the property's value from an instance `car1`.
 
 ```js
 Car.prototype.color = "red";
@@ -1443,7 +1443,7 @@ console.log(car1.color); // "red"
 
 ## Defining methods
 
-A _method_ is a function associated with an object, or, put differently, a method is a property of an object that is a function. Methods are defined the way normal functions are defined, except that they have to be assigned as the property of an object. See also [method definitions](/en-US/docs/Web/JavaScript/Reference/Functions/Method_definitions) for more details. An example is:
+A _method_ is a function associated with an object, or, put differently, a method is a property of an object that is a function. Methods are defined the way normal functions are defined, except that they have to be assigned as the property of an object. See also [method definitions](//Method_definitions) for more details. An example is:
 
 ```js
 objectName.methodName = functionName;
@@ -1486,7 +1486,7 @@ car2.displayCar();
 
 ### Using this for object references
 
-JavaScript has a special keyword, [`this`](/en-US/docs/Web/JavaScript/Reference/Operators/this), that you can use within a method to refer to the current object. For example, suppose you have 2 objects, `manager` and `intern`. Each object has its own `name`, `age` and `job`. In the function `sayHi()`, notice the use of `this.name`. When added to the 2 objects, the same function will print the message with the name of the respective object it's attached to.
+JavaScript has a special keyword, [`this`](/), that you can use within a method to refer to the current object. For example, suppose you have 2 objects, `manager` and `intern`. Each object has its own `name`, `age` and `job`. In the function `sayHi()`, notice the use of `this.name`. When added to the 2 objects, the same function will print the message with the name of the respective object it's attached to.
 
 ```js
 const manager = {
@@ -1516,14 +1516,14 @@ intern.sayHi(); // Hello, my name is Tyrone
 
 ## Defining getters and setters
 
-A [getter](/en-US/docs/Web/JavaScript/Reference/Functions/get) is a function associated with a property that gets the value of a specific property. A [setter](/en-US/docs/Web/JavaScript/Reference/Functions/set) is a function associated with a property that sets the value of a specific property. Together, they can indirectly represent the value of a property.
+A [getter](//get) is a function associated with a property that gets the value of a specific property. A [setter](//set) is a function associated with a property that sets the value of a specific property. Together, they can indirectly represent the value of a property.
 
 Getters and setters can be either
 
 - defined within [object initializers](#using_object_initializers), or
 - added later to any existing object.
 
-Within [object initializers](#using_object_initializers), getters and setters are defined like regular [methods](/en-US/docs/Web/JavaScript/Reference/Functions/Method_definitions), but prefixed with the keywords `get` or `set`. The getter method must not expect a parameter, while the setter method expects exactly one parameter (the new value to set). For instance:
+Within [object initializers](#using_object_initializers), getters and setters are defined like regular [methods](//Method_definitions), but prefixed with the keywords `get` or `set`. The getter method must not expect a parameter, while the setter method expects exactly one parameter (the new value to set). For instance:
 
 ```js
 const myObj = {
@@ -1598,12 +1598,12 @@ fruit.name = "grape";
 console.log(anotherFruit); // { name: "grape" }; not { name: "apple" }
 ```
 
-For more information about comparison operators, see [equality operators](/en-US/docs/Web/JavaScript/Reference/Operators#equality_operators).
+For more information about comparison operators, see [equality operators](/).
 
 ## See also
 
-- [Inheritance and the prototype chain](/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain)
-- [Classes](/en-US/docs/Web/JavaScript/Reference/Classes)
+- [Inheritance and the prototype chain](//Inheritance_and_the_prototype_chain)
+- [Classes](/)
 
 {{PreviousNext("Web/JavaScript/Guide/Regular_expressions", "Web/JavaScript/Guide/Using_classes")}}
 
@@ -1694,7 +1694,7 @@ doSomething()
   .catch(failureCallback);
 ```
 
-You might see this expressed with [arrow functions](/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions) instead:
+You might see this expressed with [arrow functions](//Arrow_functions) instead:
 
 ```js
 doSomething()
@@ -1707,7 +1707,7 @@ doSomething()
 ```
 
 > [!NOTE]
-> Arrow function expressions can have an [implicit return](/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions#function_body); so, `() => x` is short for `() => { return x; }`.
+> Arrow function expressions can have an [implicit return](//Arrow_functions#function_body); so, `() => x` is short for `() => { return x; }`.
 
 `doSomethingElse` and `doThirdThing` can return any value — if they return promises, that promise is first waited until it settles, and the next callback receives the fulfillment value, not the promise itself. It is important to always return promises from `then` callbacks, even if the promise always resolves to `undefined`. If the previous handler started a promise but did not return it, there's no way to track its settlement anymore, and the promise is said to be "floating".
 
@@ -1791,7 +1791,7 @@ doSomething()
   });
 ```
 
-Using [`async`/`await`](/en-US/docs/Web/JavaScript/Reference/Statements/async_function) can help you write code that's more intuitive and resembles synchronous code. Below is the same example using `async`/`await`:
+Using [`async`/`await`](/) can help you write code that's more intuitive and resembles synchronous code. Below is the same example using `async`/`await`:
 
 ```js
 async function logIngredients() {
@@ -1803,9 +1803,9 @@ async function logIngredients() {
 }
 ```
 
-Note how the code looks exactly like synchronous code, except for the `await` keywords in front of promises. One of the only tradeoffs is that it may be easy to forget the [`await`](/en-US/docs/Web/JavaScript/Reference/Statements/async_function) keyword, which can only be fixed when there's a type mismatch (e.g., trying to use a promise as a value).
+Note how the code looks exactly like synchronous code, except for the `await` keywords in front of promises. One of the only tradeoffs is that it may be easy to forget the [`await`](/) keyword, which can only be fixed when there's a type mismatch (e.g., trying to use a promise as a value).
 
-`async`/`await` builds on promises — for example, `doSomething()` is the same function as before, so there's minimal refactoring needed to change from promises to `async`/`await`. You can read more about the `async`/`await` syntax in the [async functions](/en-US/docs/Web/JavaScript/Reference/Statements/async_function) and [`await`](/en-US/docs/Web/JavaScript/Reference/Operators/await) references.
+`async`/`await` builds on promises — for example, `doSomething()` is the same function as before, so there's minimal refactoring needed to change from promises to `async`/`await`. You can read more about the `async`/`await` syntax in the [async functions](/) and [`await`](/) references.
 
 > [!NOTE]
 > `async`/`await` has the same concurrency semantics as normal promise chains. `await` within one async function does not stop the entire program, only the parts that depend on its value, so other async jobs can still run while the `await` is pending.
@@ -1850,7 +1850,7 @@ async function foo() {
 }
 ```
 
-Promises solve a fundamental flaw with the callback pyramid of doom, by catching all errors, even thrown exceptions and programming errors. This is essential for functional composition of asynchronous operations. All errors are now handled by the [`catch()`](/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/catch) method at the end of the chain, and you should almost never need to use `try`/`catch` without using `async`/`await`.
+Promises solve a fundamental flaw with the callback pyramid of doom, by catching all errors, even thrown exceptions and programming errors. This is essential for functional composition of asynchronous operations. All errors are now handled by the [`catch()`](/) method at the end of the chain, and you should almost never need to use `try`/`catch` without using `async`/`await`.
 
 ### Nesting
 
@@ -1941,18 +1941,18 @@ async function main() {
 
 ### Promise rejection events
 
-If a promise rejection event is not handled by any handler, it bubbles to the top of the call stack, and the host needs to surface it. On the web, whenever a promise is rejected, one of two events is sent to the global scope (generally, this is either the [`window`](/en-US/docs/Web/API/Window) or, if being used in a web worker, it's the [`Worker`](/en-US/docs/Web/API/Worker) or other worker-based interface). The two events are:
+If a promise rejection event is not handled by any handler, it bubbles to the top of the call stack, and the host needs to surface it. On the web, whenever a promise is rejected, one of two events is sent to the global scope (generally, this is either the [`window`](/) or, if being used in a web worker, it's the [`Worker`](/) or other worker-based interface). The two events are:
 
-- [`unhandledrejection`](/en-US/docs/Web/API/Window/unhandledrejection_event)
+- [`unhandledrejection`](//unhandledrejection_event)
   - : Sent when a promise is rejected but there is no rejection handler available.
-- [`rejectionhandled`](/en-US/docs/Web/API/Window/rejectionhandled_event)
+- [`rejectionhandled`](//rejectionhandled_event)
   - : Sent when a handler is attached to a rejected promise that has already caused an `unhandledrejection` event.
 
-In both cases, the event (of type [`PromiseRejectionEvent`](/en-US/docs/Web/API/PromiseRejectionEvent)) has as members a [`promise`](/en-US/docs/Web/API/PromiseRejectionEvent/promise) property indicating the promise that was rejected, and a [`reason`](/en-US/docs/Web/API/PromiseRejectionEvent/reason) property that provides the reason given for the promise to be rejected.
+In both cases, the event (of type [`PromiseRejectionEvent`](/)) has as members a [`promise`](//promise) property indicating the promise that was rejected, and a [`reason`](//reason) property that provides the reason given for the promise to be rejected.
 
 These make it possible to offer fallback error handling for promises, as well as to help debug issues with your promise management. These handlers are global per context, so all errors will go to the same event handlers, regardless of source.
 
-In [Node.js](/en-US/docs/Glossary/Node.js), handling promise rejection is slightly different. You capture unhandled rejections by adding a handler for the Node.js `unhandledRejection` event (notice the difference in capitalization of the name), like this:
+In [Node.js](/), handling promise rejection is slightly different. You capture unhandled rejections by adding a handler for the Node.js `unhandledRejection` event (notice the difference in capitalization of the name), like this:
 
 ```js
 process.on("unhandledRejection", (reason, promise) => {
@@ -1960,13 +1960,13 @@ process.on("unhandledRejection", (reason, promise) => {
 });
 ```
 
-For Node.js, to prevent the error from being logged to the console (the default action that would otherwise occur), adding that `process.on()` listener is all that's necessary; there's no need for an equivalent of the browser runtime's [`preventDefault()`](/en-US/docs/Web/API/Event/preventDefault) method.
+For Node.js, to prevent the error from being logged to the console (the default action that would otherwise occur), adding that `process.on()` listener is all that's necessary; there's no need for an equivalent of the browser runtime's [`preventDefault()`](/) method.
 
 However, if you add that `process.on` listener but don't also have code within it to handle rejected promises, they will just be dropped on the floor and silently ignored. So ideally, you should add code within that listener to examine each rejected promise and make sure it was not caused by an actual code bug.
 
 ## Composition
 
-There are four [composition tools](/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise#promise_concurrency) for running asynchronous operations concurrently: {{jsxref("Promise.all()")}}, {{jsxref("Promise.allSettled()")}}, {{jsxref("Promise.any()")}}, and {{jsxref("Promise.race()")}}.
+There are four [composition tools](/) for running asynchronous operations concurrently: {{jsxref("Promise.all()")}}, {{jsxref("Promise.allSettled()")}}, {{jsxref("Promise.any()")}}, and {{jsxref("Promise.race()")}}.
 
 We can start operations at the same time and wait for them all to finish like this:
 
@@ -1988,7 +1988,7 @@ These methods all run promises concurrently — a sequence of promises are start
   });
 ```
 
-In this example, we [reduce](/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce) an array of asynchronous functions down to a promise chain. The code above is equivalent to:
+In this example, we [reduce](/) an array of asynchronous functions down to a promise chain. The code above is equivalent to:
 
 ```js
 Promise.resolve()
@@ -2031,11 +2031,11 @@ However, before you compose promises sequentially, consider if it's really neces
 
 ## Cancellation
 
-`Promise` itself has no first-class protocol for cancellation, but you may be able to directly cancel the underlying asynchronous operation, typically using [`AbortController`](/en-US/docs/Web/API/AbortController).
+`Promise` itself has no first-class protocol for cancellation, but you may be able to directly cancel the underlying asynchronous operation, typically using [`AbortController`](/).
 
 ## Creating a Promise around an old callback API
 
-A {{jsxref("Promise")}} can be created from scratch using its [constructor](/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/Promise). This should be needed only to wrap old APIs.
+A {{jsxref("Promise")}} can be created from scratch using its [constructor](/). This should be needed only to wrap old APIs.
 
 In an ideal world, all asynchronous functions would already return promises. Unfortunately, some APIs still expect success and/or failure callbacks to be passed in the old way. The most obvious example is the {{domxref("Window.setTimeout", "setTimeout()")}} function:
 
@@ -2055,7 +2055,7 @@ wait(10 * 1000)
   .catch(failureCallback);
 ```
 
-The promise constructor takes an executor function that lets us resolve or reject a promise manually. Since `setTimeout()` doesn't really fail, we left out reject in this case. For more information on how the executor function works, see the [`Promise()`](/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/Promise) reference.
+The promise constructor takes an executor function that lets us resolve or reject a promise manually. Since `setTimeout()` doesn't really fail, we left out reject in this case. For more information on how the executor function works, see the [`Promise()`](/) reference.
 
 ## Timing
 
@@ -2087,11 +2087,11 @@ console.log(value); // 1 or 2?
 
 On the other hand, promises are a form of [inversion of control](https://en.wikipedia.org/wiki/Inversion_of_control) — the API implementor does not control when the callback gets called. Instead, the job of maintaining the callback queue and deciding when to call the callbacks is delegated to the promise implementation, and both the API user and API developer automatically get strong semantic guarantees, including:
 
-- Callbacks added with [`then()`](/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/then) will never be invoked before the [completion of the current run](/en-US/docs/Web/JavaScript/Reference/Execution_model#run-to-completion) of the JavaScript event loop.
+- Callbacks added with [`then()`](/) will never be invoked before the [completion of the current run](/) of the JavaScript event loop.
 - These callbacks will be invoked even if they were added _after_ the success or failure of the asynchronous operation that the promise represents.
-- Multiple callbacks may be added by calling [`then()`](/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/then) several times. They will be invoked one after another, in the order in which they were inserted.
+- Multiple callbacks may be added by calling [`then()`](/) several times. They will be invoked one after another, in the order in which they were inserted.
 
-To avoid surprises, functions passed to [`then()`](/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/then) will never be called synchronously, even with an already-resolved promise:
+To avoid surprises, functions passed to [`then()`](/) will never be called synchronously, even with an already-resolved promise:
 
 ```js
 Promise.resolve().then(() => console.log(2));
@@ -2113,7 +2113,7 @@ console.log(1); // 1, 2, 3, 4
 
 ### Task queues vs. microtasks
 
-Promise callbacks are handled as a [microtask](/en-US/docs/Web/API/HTML_DOM_API/Microtask_guide) whereas {{domxref("Window.setTimeout", "setTimeout()")}} callbacks are handled as task queues.
+Promise callbacks are handled as a [microtask](/) whereas {{domxref("Window.setTimeout", "setTimeout()")}} callbacks are handled as task queues.
 
 ```js
 const promise = new Promise((resolve, reject) => {
@@ -2139,13 +2139,13 @@ Promise callback (.then)
 event-loop cycle: Promise (fulfilled) Promise {<fulfilled>}
 ```
 
-For more details, refer to [Tasks vs. microtasks](/en-US/docs/Web/API/HTML_DOM_API/Microtask_guide/In_depth#tasks_vs._microtasks).
+For more details, refer to [Tasks vs. microtasks](//In_depth#tasks_vs._microtasks).
 
 ### When promises and tasks collide
 
 If you run into situations in which you have promises and tasks (such as events or callbacks) which are firing in unpredictable orders, it's possible you may benefit from using a microtask to check status or balance out your promises when promises are created conditionally.
 
-If you think microtasks may help solve this problem, see the [microtask guide](/en-US/docs/Web/API/HTML_DOM_API/Microtask_guide) to learn more about how to use {{domxref("Window.queueMicrotask()", "queueMicrotask()")}} to enqueue a function as a microtask.
+If you think microtasks may help solve this problem, see the [microtask guide](/) to learn more about how to use {{domxref("Window.queueMicrotask()", "queueMicrotask()")}} to enqueue a function as a microtask.
 
 ## See also
 
@@ -2161,7 +2161,7 @@ If you think microtasks may help solve this problem, see the [microtask guide](/
 
 Regular expressions are patterns used to match character combinations in strings.
 In JavaScript, regular expressions are also objects. These patterns are used with the {{jsxref("RegExp/exec", "exec()")}} and {{jsxref("RegExp/test", "test()")}} methods of {{jsxref("RegExp")}}, and with the {{jsxref("String/match", "match()")}}, {{jsxref("String/matchAll", "matchAll()")}}, {{jsxref("String/replace", "replace()")}}, {{jsxref("String/replaceAll", "replaceAll()")}}, {{jsxref("String/search", "search()")}}, and {{jsxref("String/split", "split()")}} methods of {{jsxref("String")}}.
-This chapter describes JavaScript regular expressions. It provides a brief overview of each syntax element. For a detailed explanation of each one's semantics, read the [regular expressions](/en-US/docs/Web/JavaScript/Reference/Regular_expressions) reference.
+This chapter describes JavaScript regular expressions. It provides a brief overview of each syntax element. For a detailed explanation of each one's semantics, read the [regular expressions](/) reference.
 
 ## Creating a regular expression
 
@@ -2189,7 +2189,7 @@ You construct a regular expression in one of two ways:
 
 A regular expression pattern is composed of simple characters, such as `/abc/`, or a combination of simple and special characters, such as `/ab*c/` or `/Chapter (\d+)\.\d*/`.
 The last example includes parentheses, which are used as a memory device.
-The match made with this part of the pattern is remembered for later use, as described in [Using groups](/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Groups_and_backreferences#using_groups).
+The match made with this part of the pattern is remembered for later use, as described in [Using groups](//Regular_expressions/Groups_and_backreferences#using_groups).
 
 ### Using simple patterns
 
@@ -2206,13 +2206,13 @@ In the string `"cbbabbbbcdebc"`, this pattern will match the substring `"abbbbc"
 
 The following pages provide lists of the different special characters that fit into each category, along with descriptions and examples.
 
-- [Assertions](/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Assertions) guide
+- [Assertions](//Regular_expressions/Assertions) guide
   - : Assertions include boundaries, which indicate the beginnings and endings of lines and words, and other patterns indicating in some way that a match is possible (including look-ahead, look-behind, and conditional expressions).
-- [Character classes](/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Character_classes) guide
+- [Character classes](//Regular_expressions/Character_classes) guide
   - : Distinguish different types of characters. For example, distinguishing between letters and digits.
-- [Groups and backreferences](/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Groups_and_backreferences) guide
+- [Groups and backreferences](//Regular_expressions/Groups_and_backreferences) guide
   - : Groups group multiple patterns as a whole, and capturing groups provide extra submatch information when using a regular expression pattern to match against a string. Backreferences refer to a previously captured group in the same regular expression.
-- [Quantifiers](/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Quantifiers) guide
+- [Quantifiers](//Regular_expressions/Quantifiers) guide
   - : Indicate numbers of characters or expressions to match.
 
 If you want to look at all the special characters that can be used in regular expressions in a single table, see the following:
@@ -2241,7 +2241,7 @@ If you want to look at all the special characters that can be used in regular ex
       <td>
         <p>
           <a
-            href="/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Character_classes"
+            href="//Regular_expressions/Character_classes"
             >Character classes</a
           >
         </p>
@@ -2256,7 +2256,7 @@ If you want to look at all the special characters that can be used in regular ex
       <td>
         <p>
           <a
-            href="/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Assertions"
+            href="//Regular_expressions/Assertions"
             >Assertions</a
           >
         </p>
@@ -2270,7 +2270,7 @@ If you want to look at all the special characters that can be used in regular ex
       <td>
         <p>
           <a
-            href="/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Groups_and_backreferences"
+            href="//Regular_expressions/Groups_and_backreferences"
             >Groups and backreferences</a
           >
         </p>
@@ -2285,7 +2285,7 @@ If you want to look at all the special characters that can be used in regular ex
       <td>
         <p>
           <a
-            href="/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Quantifiers"
+            href="//Regular_expressions/Quantifiers"
             >Quantifiers</a
           >
         </p>
@@ -2295,14 +2295,14 @@ If you want to look at all the special characters that can be used in regular ex
 </table>
 
 > [!NOTE]
-> [A larger cheat sheet is also available](/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Cheatsheet) (only aggregating parts of those individual articles).
+> [A larger cheat sheet is also available](//Regular_expressions/Cheatsheet) (only aggregating parts of those individual articles).
 
 ### Escaping
 
 If you need to use any of the special characters literally (actually searching for a `"*"`, for instance), you should escape it by putting a backslash in front of it. For instance, to search for `"a"` followed by `"*"` followed by `"b"`, you'd use `/a\*b/` — the backslash "escapes" the `"*"`, making it literal instead of special.
 
 > [!NOTE]
-> In many cases, when trying match a special character, you can wrap it in a [character class](/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Character_classes) as an alternative to escaping, for example `/a[*]b/`.
+> In many cases, when trying match a special character, you can wrap it in a [character class](//Regular_expressions/Character_classes) as an alternative to escaping, for example `/a[*]b/`.
 
 Similarly, if you're writing a regular expression literal and need to match a slash ("/"), you need to escape that (otherwise, it terminates the pattern).
 For instance, to search for the string "/example/" followed by one or more alphabetic characters, you'd use `/\/example\/[a-z]+/i`—the backslashes before each slash make them literal.
@@ -2318,7 +2318,7 @@ The {{jsxref("RegExp.escape()")}} function returns a new string where all specia
 ### Using parentheses
 
 Parentheses around any part of the regular expression pattern causes that part of the matched substring to be remembered.
-Once remembered, the substring can be recalled for other use. See [Groups and backreferences](/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Groups_and_backreferences#using_groups) for more details.
+Once remembered, the substring can be recalled for other use. See [Groups and backreferences](//Regular_expressions/Groups_and_backreferences#using_groups) for more details.
 
 ## Using regular expressions in JavaScript
 
@@ -2502,7 +2502,7 @@ and get the same result.
 The `m` flag is used to specify that a multiline input string should be treated as multiple lines.
 If the `m` flag is used, `^` and `$` match at the start or end of any line within the input string instead of the start or end of the entire string.
 
-The `i`, `m`, and `s` flags can be enabled or disabled for specific parts of a regex using the [modifier](/en-US/docs/Web/JavaScript/Reference/Regular_expressions/Modifier) syntax.
+The `i`, `m`, and `s` flags can be enabled or disabled for specific parts of a regex using the [modifier](//Modifier) syntax.
 
 #### Using the global search flag with exec()
 
@@ -2526,13 +2526,13 @@ console.log(str.match(re)); // ["fee ", "fi ", "fo "]
 
 #### Using unicode regular expressions
 
-The `u` flag is used to create "unicode" regular expressions; that is, regular expressions which support matching against unicode text. An important feature that's enabled in unicode mode is [Unicode property escapes](/en-US/docs/Web/JavaScript/Reference/Regular_expressions/Unicode_character_class_escape). For example, the following regular expression might be used to match against an arbitrary unicode "word":
+The `u` flag is used to create "unicode" regular expressions; that is, regular expressions which support matching against unicode text. An important feature that's enabled in unicode mode is [Unicode property escapes](//Unicode_character_class_escape). For example, the following regular expression might be used to match against an arbitrary unicode "word":
 
 ```js
 /\p{L}*/u;
 ```
 
-Unicode regular expressions have different execution behavior as well. [`RegExp.prototype.unicode`](/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp/unicode) contains more explanation about this.
+Unicode regular expressions have different execution behavior as well. [`RegExp.prototype.unicode`](/) contains more explanation about this.
 
 ## Examples
 
@@ -2540,7 +2540,7 @@ Unicode regular expressions have different execution behavior as well. [`RegExp.
 > Several examples are also available in:
 >
 > - The reference pages for {{jsxref("RegExp/exec", "exec()")}}, {{jsxref("RegExp/test", "test()")}}, {{jsxref("String/match", "match()")}}, {{jsxref("String/matchAll", "matchAll()")}}, {{jsxref("String/search", "search()")}}, {{jsxref("String/replace", "replace()")}}, {{jsxref("String/split", "split()")}}
-> - The guide articles: [character classes](/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Character_classes), [assertions](/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Assertions), [groups and backreferences](/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Groups_and_backreferences), [quantifiers](/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Quantifiers)
+> - The guide articles: [character classes](//Regular_expressions/Character_classes), [assertions](//Regular_expressions/Assertions), [groups and backreferences](//Regular_expressions/Groups_and_backreferences), [quantifiers](//Regular_expressions/Quantifiers)
 
 ### Using special characters to verify input
 

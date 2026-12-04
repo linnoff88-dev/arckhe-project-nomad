@@ -31,7 +31,7 @@ We are committed to providing a welcoming environment for everyone. Disrespectfu
 
 ## Before You Start
 
-**Open an issue first.** Before writing any code for a non-trivial change, you must [open an issue](../../issues/new) to discuss your proposed change. This helps avoid duplicate work and ensures your contribution aligns with the project's direction. **Pull requests submitted without a corresponding issue may be closed at the maintainers' discretion.**
+**Open an issue first.** Before writing any code for a non-trivial change, you must [open an issue](https://linnoff88-dev.github.io/arckhe-project-nomad/) to discuss your proposed change. This helps avoid duplicate work and ensures your contribution aligns with the project's direction. **Pull requests submitted without a corresponding issue may be closed at the maintainers' discretion.**
 
 **Trivial fixes are exempt** and may be submitted directly as a PR. Examples:
 - Typo and grammar corrections

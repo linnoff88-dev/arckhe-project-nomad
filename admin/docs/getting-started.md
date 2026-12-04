@@ -47,7 +47,7 @@ A stable internet connection is required during installation only. After that, N
 
 The installer sets up Docker and the NVIDIA Container Toolkit for you, but it does **not** install the GPU driver itself. You need that on the host beforehand.
 
-On Ubuntu, the easiest way is to check **"Install third-party drivers for graphics and Wi-Fi hardware"** during setup. If you skipped that, or you added the GPU later, install the driver first and then use **Force Reinstall** on the AI Assistant in the [Supply Depot](/supply-depot) to pick it up.
+On Ubuntu, the easiest way is to check **"Install third-party drivers for graphics and Wi-Fi hardware"** during setup. If you skipped that, or you added the GPU later, install the driver first and then use **Force Reinstall** on the AI Assistant in the [Supply Depot](/) to pick it up.
 
 Without a GPU, the AI Assistant still works. It just runs on the CPU, which is considerably slower.
 
@@ -57,16 +57,16 @@ Without a GPU, the AI Assistant still works. It just runs on the CPU, which is c
 
 If this is your first time using NOMAD, the Easy Setup wizard will help you get everything configured.
 
-**[Launch Easy Setup →](/easy-setup)**
+**[Launch Easy Setup →](/)**
 
-![Easy Setup Wizard — Step 1: Choose your capabilities](/docs/easy-setup-step1.webp)
+![Easy Setup Wizard — Step 1: Choose your capabilities](/docs/-step1.webp)
 
 The wizard walks you through four simple steps:
 1. **Capabilities** — Choose what to enable: Information Library, AI Assistant, Education Platform, Maps, Data Tools, and Notes
 2. **Maps** — Select geographic regions for offline maps
 3. **Content** — Choose curated content collections with Essential, Standard, or Comprehensive tiers
 
-![Content tiers — Essential, Standard, and Comprehensive](/docs/easy-setup-tiers.webp)
+![Content tiers — Essential, Standard, and Comprehensive](/docs/-tiers.webp)
 4. **Review** — Confirm your selections and start downloading
 
 Depending on what you selected, downloads may take a while. You can monitor progress in the Settings area, continue using features that are already installed, or leave your server running overnight for large downloads.
@@ -86,7 +86,7 @@ The Information Library stores compressed versions of websites and references th
 - Classic books from Project Gutenberg
 
 **How to use it:**
-1. Click **Information Library** from the Command Center home screen or the [Supply Depot](/supply-depot)
+1. Click **Information Library** from the Command Center home screen or the [Supply Depot](/)
 2. Choose a collection (like Wikipedia)
 3. Search or browse just like the regular website
 
@@ -103,7 +103,7 @@ The Education Platform provides complete educational courses that work offline.
 - Works for all ages
 
 **How to use it:**
-1. Click **Education Platform** from the Command Center home screen or the [Supply Depot](/supply-depot)
+1. Click **Education Platform** from the Command Center home screen or the [Supply Depot](/)
 2. Sign in or create a learner account
 3. Browse courses and start learning
 
@@ -113,7 +113,7 @@ The Education Platform provides complete educational courses that work offline.
 
 ### AI Assistant — Built-in Chat
 
-![AI Chat interface](/docs/ai-chat.webp)
+![AI Chat interface](/)
 
 NOMAD includes a built-in AI chat interface powered by Ollama. It runs entirely on your server — no internet needed, no data sent anywhere.
 
@@ -125,21 +125,21 @@ NOMAD includes a built-in AI chat interface powered by Ollama. It runs entirely 
 - Brainstorm ideas and assist with problem-solving
 
 **How to use it:**
-1. Click **AI Chat** from the Command Center or go to [Chat](/chat)
+1. Click **AI Chat** from the Command Center or go to [Chat](/)
 2. Type your question or request
 3. The AI responds in conversational style
 
 **Tip:** Be specific in your questions. Instead of "tell me about plants," try "what vegetables grow well in shade?"
 
-**Note:** The AI Assistant must be installed first. Enable it during Easy Setup or install it from the [Supply Depot](/supply-depot).
+**Note:** The AI Assistant must be installed first. Enable it during Easy Setup or install it from the [Supply Depot](/).
 
-**GPU Acceleration:** If your server has an NVIDIA GPU, NOMAD's installer sets up GPU support for you (it installs the [NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html) and configures Docker automatically). You only need the NVIDIA driver present on the host, which on Ubuntu you get by enabling "Install third-party drivers" during setup. With a GPU, AI responses are dramatically faster (10-20x improvement). If you add a GPU later, go to the [Supply Depot](/supply-depot) and **Force Reinstall** the AI Assistant to enable it.
+**GPU Acceleration:** If your server has an NVIDIA GPU, NOMAD's installer sets up GPU support for you (it installs the [NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html) and configures Docker automatically). You only need the NVIDIA driver present on the host, which on Ubuntu you get by enabling "Install third-party drivers" during setup. With a GPU, AI responses are dramatically faster (10-20x improvement). If you add a GPU later, go to the [Supply Depot](/) and **Force Reinstall** the AI Assistant to enable it.
 
 ---
 
 ### Knowledge Base — Document-Aware AI
 
-![Knowledge Base upload interface](/docs/knowledge-base.webp)
+![Knowledge Base upload interface](/)
 
 The Knowledge Base lets you upload documents so the AI can reference them when answering your questions. It uses semantic search (RAG via Qdrant) to find relevant information from your uploaded files.
 
@@ -148,7 +148,7 @@ The Knowledge Base lets you upload documents so the AI can reference them when a
 - NOMAD documentation is automatically loaded when the AI Assistant is installed
 
 **How to use it:**
-1. Go to **[Knowledge Base →](/knowledge-base)**
+1. Go to **[Knowledge Base →](/)**
 2. Upload your documents (PDFs, text files, etc.)
 3. Documents are processed and indexed automatically
 4. Ask questions in AI Chat — the AI will reference your uploaded documents when relevant
@@ -164,7 +164,7 @@ The Knowledge Base lets you upload documents so the AI can reference them when a
 
 ### Maps — Offline Navigation
 
-![Offline maps viewer](/docs/maps.webp)
+![Offline maps viewer](/)
 
 View maps without internet. Download the regions you need before going offline.
 
@@ -180,7 +180,7 @@ View maps without internet. Download the regions you need before going offline.
 
 **Tip:** Download maps for areas you travel to frequently, plus neighboring regions just in case.
 
-**[Open Maps →](/maps)**
+**[Open Maps →](/)**
 
 ---
 
@@ -197,12 +197,12 @@ As your needs change, you can add more content anytime:
 
 ### Wikipedia Selector
 
-![Content Explorer — browse and download Wikipedia packages and curated collections](/docs/content-explorer.webp)
+![Content Explorer — browse and download Wikipedia packages and curated collections](/)
 
 NOMAD includes a dedicated Wikipedia content management tool for browsing and downloading Wikipedia packages.
 
 **How to use it:**
-1. Go to **[Content Explorer →](/settings/zim/remote-explorer)**
+1. Go to **[Content Explorer →](/)**
 2. Browse available Wikipedia packages by language and size
 3. Select and download the packages you want
 
@@ -210,12 +210,12 @@ NOMAD includes a dedicated Wikipedia content management tool for browsing and do
 
 ### System Benchmark
 
-![System Benchmark with NOMAD Score and Builder Tag](/docs/benchmark.webp)
+![System Benchmark with NOMAD Score and Builder Tag](/)
 
 Test your hardware performance and see how your NOMAD build stacks up against the community.
 
 **How to use it:**
-1. Go to **[System Benchmark →](/settings/benchmark)**
+1. Go to **[System Benchmark →](/)**
 2. Choose a benchmark type: Full, System Only, or AI Only
 3. View your NOMAD Score (a weighted composite of CPU, memory, disk, and AI performance)
 4. Create a Builder Tag (your NOMAD-themed identity, like "Tactical-Llama-1234")
@@ -233,7 +233,7 @@ While you have internet, periodically check for updates:
 
 Content updates (Wikipedia, maps, etc.) can be managed separately from software updates.
 
-**Automatic updates:** NOMAD can also keep itself current without you having to check. Software, installed apps, and content can each be set to update automatically on an opt-in basis, with safety checks and a time window you control. See the **[Updates guide](/docs/updates)** for the full picture.
+**Automatic updates:** NOMAD can also keep itself current without you having to check. Software, installed apps, and content can each be set to update automatically on an opt-in basis, with safety checks and a time window you control. See the **[Updates guide](/)** for the full picture.
 
 **Early Access Channel:** Want the latest features before they hit stable? Enable the Early Access Channel from the Check for Updates page to receive release candidate builds. You can switch back to stable anytime.
 
@@ -268,7 +268,7 @@ Check storage usage in **Settings → System**.
 ### Getting Help
 
 - **In-app docs:** You're reading them now
-- **AI assistant:** Ask a question in [AI Chat](/chat)
+- **AI assistant:** Ask a question in [AI Chat](/)
 - **Release notes:** See what's new in each version
 
 ---
@@ -279,8 +279,8 @@ You're ready to use NOMAD Here are some things to try:
 
 1. **Look something up** — Search for a topic in the Information Library
 2. **Learn something** — Start a Khan Academy course in the Education Platform
-3. **Ask a question** — Chat with the AI in [AI Chat](/chat)
+3. **Ask a question** — Chat with the AI in [AI Chat](/)
 4. **Explore maps** — Find your neighborhood in the Maps viewer
-5. **Upload a document** — Add a PDF to the [Knowledge Base](/knowledge-base) and ask the AI about it
+5. **Upload a document** — Add a PDF to the [Knowledge Base](/) and ask the AI about it
 
 Enjoy your offline knowledge server!
